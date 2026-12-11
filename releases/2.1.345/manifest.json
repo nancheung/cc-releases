@@ -1,0 +1,83 @@
+{
+  "version": "2.1.345",
+  "manifestSignatureEnforcement": "flag",
+  "commit": "7167d16771ed74eb835d477bdd63ccb1682ae2d5",
+  "buildDate": "2026-12-10T17:12:06Z",
+  "platforms": {
+    "darwin-arm64": {
+      "binary": "claude",
+      "checksum": "5aa4a299fe6fc9d03003c1e98684b2f27ccb9ebf0f29fd0467e98eacd5ab737c",
+      "size": 317745840
+    },
+    "darwin-x64": {
+      "binary": "claude",
+      "checksum": "5e2e7f0ef52ea7de1d9e5442f23e9a2e5591ce534f29dc4aba4539629c4668f9",
+      "size": 296998256
+    },
+    "linux-arm64": {
+      "binary": "claude",
+      "checksum": "15c947b38f057fae24a172a02f236e5d08dab8377f2c7b152c41905f59975ac1",
+      "size": 325969664
+    },
+    "linux-x64": {
+      "binary": "claude",
+      "checksum": "ae700e8ead0ca546017716bb07d708b13647de63e0cb9218eed14f3ec59139d6",
+      "size": 303960936
+    },
+    "linux-arm64-musl": {
+      "binary": "claude",
+      "checksum": "3040a189f7deb9aa8b3b7736479083e78614e676e8031d62d61c62fcf77948a8",
+      "size": 321679656
+    },
+    "linux-x64-musl": {
+      "binary": "claude",
+      "checksum": "9e126c423aca75b454ee768e5031b9457a490f6efc0e65177270b5be1d7f3ae1",
+      "size": 299348432
+    },
+    "win32-x64": {
+      "binary": "claude.exe",
+      "checksum": "80e6fb7edc7adc550fb0845e47e0b260ab1b94bd7a32c12e501966723a0da6e2",
+      "size": 307703968
+    },
+    "win32-arm64": {
+      "binary": "claude.exe",
+      "checksum": "90d5dbb0a8d3f822da7b17703a11161c9d65db2ec8578c3c2086622b744387de",
+      "size": 329312416
+    }
+  },
+  "sdkCompat": {
+    "testedWrapperVersions": [
+      "0.3.309",
+      "0.3.310",
+      "0.3.311",
+      "0.3.312",
+      "0.3.314",
+      "0.3.315",
+      "0.3.316",
+      "0.3.317",
+      "0.3.318",
+      "0.3.319",
+      "0.3.321",
+      "0.3.322",
+      "0.3.323",
+      "0.3.324",
+      "0.3.325",
+      "0.3.326",
+      "0.3.327",
+      "0.3.328",
+      "0.3.329",
+      "0.3.330",
+      "0.3.331",
+      "0.3.332",
+      "0.3.333",
+      "0.3.334",
+      "0.3.335",
+      "0.3.336",
+      "0.3.337",
+      "0.3.339",
+      "0.3.340",
+      "0.3.341"
+    ],
+    "harnessSchema": 1
+  }
+}
